@@ -9,6 +9,14 @@
 | Section headings, icons, subtitles | No                                                 | Yes, drawn by your screen                                         |
 | Setup                              | None                                               | One route and one screen                                          |
 
+On iOS 26, in a release build of a NitroUI app:
+
+| `sheet`: a place                                                              | `sheet`: share                                                                   | `system`: a place                                                                 |
+| ----------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| ![The place sheet in NitroUI's stack sheet](/screenshots/ios-place-sheet.png) | ![Share destinations, only the installed ones](/screenshots/ios-share-sheet.png) | ![The same actions in the system action sheet](/screenshots/ios-place-system.png) |
+
+On iOS 26 the system sheet has no Cancel row: a tap outside it cancels.
+
 ## The `sheet` route
 
 The core never draws rows itself: your screen does, with your own components, so the sheet looks

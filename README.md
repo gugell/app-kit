@@ -11,6 +11,12 @@ the actions: directions in every installed maps app, copy the address, share to 
 | [`@gugell/nitro-ui-action-sheet-share`](packages/share)           | Share destinations in the order you choose: WhatsApp, Telegram, Viber, Messenger, X, Messages, Mail, copy link, the system share sheet.                                  |
 | [`@gugell/navigation-apps`](packages/navigation-apps)             | The app catalog behind the navigation pack: deep links, web fallbacks, presentation order, query schemes. Plain TypeScript, also used from React Native.                 |
 
+| A place, in NitroUI's sheet                                                               | Share destinations                                                                           | The system action sheet                                                                            |
+| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| <img src="docs/public/screenshots/ios-place-sheet.png" width="260" alt="The place sheet"> | <img src="docs/public/screenshots/ios-share-sheet.png" width="260" alt="Share destinations"> | <img src="docs/public/screenshots/ios-place-system.png" width="260" alt="The system action sheet"> |
+
+iOS 26 simulator, release build. Share lists only the apps that are installed.
+
 ```ts
 import { configureActionSheet } from '@gugell/nitro-ui-action-sheet'
 import { openDirections } from '@gugell/nitro-ui-action-sheet-navigation'
