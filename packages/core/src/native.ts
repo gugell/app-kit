@@ -5,11 +5,15 @@ import { SystemActionSheet } from './specs/SystemActionSheet.nitro'
 import { URLProbe } from './specs/URLProbe.nitro'
 import type { ActionSheetNative } from './types'
 
-// The Hermes lib NitroUI types against has no timers; NitroUI installs the global at runtime.
-// A function declaration merges with DOM's or Node's when an app includes them.
-declare global {
-  function setTimeout(callback: () => void, ms: number): unknown
+/**
+ * The runtime's timer. The Hermes lib NitroUI types against declares none, though NitroUI installs
+ * one; read from globalThis so no global type is declared (one would clash with an app's DOM or
+ * Node timer types).
+ */
+interface TimerHost {
+  setTimeout(callback: () => void, ms: number): unknown
 }
+const timers = globalThis as unknown as TimerHost
 
 export const nitroNative: ActionSheetNative = {
   platform: Platform.OS,
@@ -20,5 +24,5 @@ export const nitroNative: ActionSheetNative = {
       () => false,
     ),
   showSystemSheet: (options) => SystemActionSheet.show(options),
-  wait: (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+  wait: (ms) => new Promise((resolve) => timers.setTimeout(() => resolve(), ms)),
 }
