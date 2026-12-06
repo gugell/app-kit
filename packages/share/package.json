@@ -1,0 +1,57 @@
+{
+  "name": "@gugell/nitro-ui-action-sheet-share",
+  "version": "0.1.0",
+  "description": "Share destinations for @gugell/nitro-ui-action-sheet: WhatsApp, Telegram, Viber, Messenger, X, Messages, Mail, copy link and the system share sheet, in the order you choose, showing only the apps installed.",
+  "keywords": [
+    "action-sheet",
+    "nitro-ui",
+    "nitroui",
+    "share",
+    "share-sheet",
+    "telegram",
+    "whatsapp"
+  ],
+  "homepage": "https://github.com/gugell/nitro-ui-action-sheet#readme",
+  "bugs": {
+    "url": "https://github.com/gugell/nitro-ui-action-sheet/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugell/nitro-ui-action-sheet.git",
+    "directory": "packages/share"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./providers": "./src/providers.ts",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@gugell/nitro-ui-action-sheet": "workspace:*",
+    "@types/react": "catalog:",
+    "nitro-core": "catalog:",
+    "nitro-ui-core": "catalog:",
+    "react": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "@gugell/nitro-ui-action-sheet": "workspace:^"
+  }
+}
