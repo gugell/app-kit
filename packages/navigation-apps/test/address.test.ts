@@ -33,8 +33,26 @@ describe('directions to an address', () => {
 
   it('falls back to the web, and to nothing without a place', () => {
     expect(directionsWebUrl(NavigationApp.LYFT, { address })).toBe(
-      'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Stephansplatz+1%2C+1010+Wien',
+      'https://www.google.com/maps/dir/?api=1&destination=Stephansplatz+1%2C+1010+Wien',
     )
     expect(directionsWebUrl(NavigationApp.WAZE, {})).toBeNull()
+    expect(directionsWebUrl(NavigationApp.GOOGLE_MAPS, { address: '' })).toBeNull()
+  })
+
+  it('points the web link at the coordinates, never the name', () => {
+    const point = { lat: 48.2085, lng: 16.373 }
+    expect(directionsWebUrl(NavigationApp.GOOGLE_MAPS, { point, address, name: 'Dom' })).toBe(
+      'https://www.google.com/maps/dir/?api=1&destination=48.2085%2C16.373',
+    )
+    expect(directionsWebUrl(NavigationApp.APPLE_MAPS, { point, name: 'Dom', transportMode: 'walking' })).toBe(
+      'https://maps.apple.com/?daddr=48.2085%2C16.373&q=Dom&dirflg=w',
+    )
+    expect(directionsWebUrl(NavigationApp.WAZE, { point })).toBe('https://waze.com/ul?ll=48.2085%2C16.373&navigate=yes')
+  })
+
+  it('sets the travel mode only when asked', () => {
+    expect(directionsWebUrl(NavigationApp.GOOGLE_MAPS, { address, transportMode: 'transit' })).toBe(
+      'https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Stephansplatz+1%2C+1010+Wien',
+    )
   })
 })
