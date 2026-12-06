@@ -1,6 +1,6 @@
 {
   "name": "@gugell/nitro-app",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The nitro-app CLI for NitroUI apps: writes the URL schemes your packages probe into Info.plist and the Android manifest (install), and checks them (doctor).",
   "keywords": [
     "android-manifest",

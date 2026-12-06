@@ -1,6 +1,6 @@
 {
   "name": "@gugell/navigation-apps",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Every navigation and ride app a phone may have, with the deep link and web fallback for directions to a place: one catalog for React Native, NitroUI or any JavaScript runtime.",
   "keywords": [
     "apple-maps",
