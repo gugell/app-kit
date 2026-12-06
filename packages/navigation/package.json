@@ -1,0 +1,61 @@
+{
+  "name": "@gugell/nitro-ui-action-sheet-navigation",
+  "version": "0.1.0",
+  "description": "Directions and place actions for @gugell/nitro-ui-action-sheet: every installed maps, transit and ride app, copy the address or coordinates, share the place.",
+  "keywords": [
+    "action-sheet",
+    "apple-maps",
+    "directions",
+    "google-maps",
+    "navigation",
+    "nitro-ui",
+    "nitroui",
+    "waze"
+  ],
+  "homepage": "https://github.com/gugell/nitro-ui-action-sheet#readme",
+  "bugs": {
+    "url": "https://github.com/gugell/nitro-ui-action-sheet/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugell/nitro-ui-action-sheet.git",
+    "directory": "packages/navigation"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./providers": "./src/providers.ts",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@gugell/navigation-apps": "workspace:^"
+  },
+  "devDependencies": {
+    "@gugell/nitro-ui-action-sheet": "workspace:*",
+    "@types/react": "catalog:",
+    "nitro-core": "catalog:",
+    "nitro-ui-core": "catalog:",
+    "react": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "@gugell/nitro-ui-action-sheet": "workspace:^"
+  }
+}
