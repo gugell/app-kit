@@ -1,0 +1,18 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@4.1.0/schema.json",
+  "baseBranch": "main",
+  "access": "public",
+  "fixed": [
+    [
+      "@gugell/nitro-ui-action-sheet",
+      "@gugell/nitro-ui-action-sheet-navigation",
+      "@gugell/nitro-ui-action-sheet-share",
+      "@gugell/navigation-apps"
+    ]
+  ],
+  "updateInternalDependencies": "patch",
+  "changelog": ["@changesets/changelog-github", { "repo": "gugell/nitro-ui-action-sheet" }],
+  "commit": false,
+  "format": false,
+  "privatePackages": { "version": false, "tag": false }
+}
