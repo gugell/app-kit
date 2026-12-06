@@ -17,5 +17,6 @@ await presentShare(
 )
 ```
 
-Declare `SHARE_IOS_QUERY_SCHEMES` and `SHARE_ANDROID_QUERY_*` in the host app
-([setup](https://gugell.github.io/nitro-ui-action-sheet/guide/share)).
+The host app declares the schemes it probes: `npx nitro-app install`
+([`@gugell/nitro-app`](https://www.npmjs.com/package/@gugell/nitro-app)) writes them
+([setup](https://gugell.github.io/app-kit/guide/share)).

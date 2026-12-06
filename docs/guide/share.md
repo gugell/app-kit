@@ -40,4 +40,4 @@ const line: ShareTarget = {
 presentShare(content, { destinations: [line, 'whatsapp', 'more'], labels, cancelTitle: 'Cancel' })
 ```
 
-Declare its scheme next to `SHARE_IOS_QUERY_SCHEMES` and `SHARE_ANDROID_QUERY_SCHEMES`.
+List its scheme in your app's package.json, `"nitroApp": { "queries": { "ios": ["line"], "android": { "schemes": ["line"] } } }`, and run `npx nitro-app install`.

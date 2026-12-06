@@ -16,17 +16,17 @@ The packs are plain TypeScript on top of the core.
 
 ## Declare the apps you probe
 
-iOS and Android only tell an app about other apps it declares. NitroUI packages can't add these
-for you, so the host app lists them:
+iOS and Android only tell an app about other apps it declares, and a NitroUI package can't add
+the declarations itself. The [`nitro-app` CLI](./cli) writes them from what your packages list:
 
-- **iOS**: `LSApplicationQueriesSchemes` in `ios/NitroUI/Info.plist` holds every scheme in
-  `IOS_QUERY_SCHEMES` (navigation) and `SHARE_IOS_QUERY_SCHEMES` (share).
-- **Android**: `<queries>` in `AndroidManifest.xml` holds one `<intent>` (`VIEW` + `<data android:scheme>`)
-  per scheme in `ANDROID_QUERY_SCHEMES` / `SHARE_ANDROID_QUERY_SCHEMES`, and one `<package>` per id
-  in `ANDROID_QUERY_PACKAGES` / `SHARE_ANDROID_QUERY_PACKAGES`.
+```sh
+npm install -D @gugell/nitro-app
+npx nitro-app install   # LSApplicationQueriesSchemes in Info.plist, <queries> in AndroidManifest.xml
+npx nitro-app doctor    # in CI: exits 1 when a scheme is missing
+```
 
-A scheme left out is not an error: the app just never appears. Keep a test that reads both files
-and checks they cover the lists.
+A scheme left out is not an error at runtime: the app just never appears. That is why `doctor`
+belongs in CI.
 
 ## Show a sheet
 

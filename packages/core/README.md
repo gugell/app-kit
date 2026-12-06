@@ -24,4 +24,4 @@ const provider: ActionProvider<string> = async (text) => [
 await presentActions('hello', provider, { title: 'Hello', cancelTitle: 'Cancel' })
 ```
 
-See the [docs](https://gugell.github.io/nitro-ui-action-sheet/) for the sheet route and packs.
+See the [docs](https://gugell.github.io/app-kit/) for the sheet route and packs.

@@ -12,14 +12,14 @@
     "nitroui",
     "waze"
   ],
-  "homepage": "https://github.com/gugell/nitro-ui-action-sheet#readme",
+  "homepage": "https://github.com/gugell/app-kit#readme",
   "bugs": {
-    "url": "https://github.com/gugell/nitro-ui-action-sheet/issues"
+    "url": "https://github.com/gugell/app-kit/issues"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gugell/nitro-ui-action-sheet.git",
+    "url": "git+https://github.com/gugell/app-kit.git",
     "directory": "packages/navigation"
   },
   "files": [

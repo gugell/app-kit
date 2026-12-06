@@ -1,9 +1,10 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: 'nitro-ui-action-sheet',
-  description: 'A predefined sheet of actions for whatever the person picked, in NitroUI apps.',
-  base: '/nitro-ui-action-sheet/',
+  title: 'app-kit',
+  description:
+    'Building blocks for NitroUI apps: action sheets for directions and share, the app catalogs behind them, and the nitro-app CLI.',
+  base: '/app-kit/',
   cleanUrls: true,
   lastUpdated: true,
   themeConfig: {
@@ -27,11 +28,12 @@ export default defineConfig({
           { text: 'Writing a pack', link: '/guide/writing-a-pack' },
         ],
       },
+      { text: 'Tools', items: [{ text: 'nitro-app CLI', link: '/guide/cli' }] },
       { text: 'Reference', items: [{ text: 'API', link: '/reference/api' }] },
     ],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/gugell/nitro-ui-action-sheet' }],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/gugell/app-kit' }],
     search: { provider: 'local' },
-    editLink: { pattern: 'https://github.com/gugell/nitro-ui-action-sheet/edit/main/docs/:path' },
+    editLink: { pattern: 'https://github.com/gugell/app-kit/edit/main/docs/:path' },
     footer: { message: 'MIT licensed' },
   },
 })

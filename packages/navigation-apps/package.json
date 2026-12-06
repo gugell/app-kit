@@ -12,14 +12,14 @@
     "uber",
     "waze"
   ],
-  "homepage": "https://github.com/gugell/nitro-ui-action-sheet#readme",
+  "homepage": "https://github.com/gugell/app-kit#readme",
   "bugs": {
-    "url": "https://github.com/gugell/nitro-ui-action-sheet/issues"
+    "url": "https://github.com/gugell/app-kit/issues"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gugell/nitro-ui-action-sheet.git",
+    "url": "git+https://github.com/gugell/app-kit.git",
     "directory": "packages/navigation-apps"
   },
   "files": [
@@ -58,5 +58,59 @@
     "tsdown": "0.23.7",
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "nitroApp": {
+    "queries": {
+      "ios": [
+        "comgooglemaps",
+        "waze",
+        "citymapper",
+        "uber",
+        "lyft",
+        "navigon",
+        "transit",
+        "yandexnavi",
+        "tomtomhome",
+        "com.sygic.aura",
+        "here.directions",
+        "moovit",
+        "mapsme",
+        "cabify",
+        "baidumap",
+        "taxis99",
+        "iosamap",
+        "bingmaps"
+      ],
+      "android": {
+        "schemes": [
+          "geo",
+          "http",
+          "https",
+          "google.navigation",
+          "waze",
+          "citymapper",
+          "uber",
+          "lyft",
+          "navigon",
+          "transit",
+          "yandexnavi",
+          "tomtomhome",
+          "com.sygic.aura",
+          "here.directions",
+          "moovit",
+          "mapsme",
+          "cabify",
+          "baidumap",
+          "taxis99",
+          "iosamap",
+          "bingmaps"
+        ],
+        "packages": [
+          "com.google.android.apps.maps",
+          "com.waze",
+          "com.citymapper.app.release"
+        ]
+      }
+    }
   }
 }

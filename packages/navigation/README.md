@@ -11,6 +11,6 @@ const place = { name: 'Porgy & Bess', point: { lat: 48.2047, lng: 16.3737 }, add
 await openDirections(place, { labels: { directions: 'Directions', ride: 'Ride' }, cancelTitle: 'Cancel' })
 ```
 
-iOS and Android only report apps the host app declares: add `IOS_QUERY_SCHEMES` to
-`LSApplicationQueriesSchemes` and `ANDROID_QUERY_SCHEMES` / `ANDROID_QUERY_PACKAGES` to the
-manifest's `<queries>` ([setup](https://gugell.github.io/nitro-ui-action-sheet/guide/navigation)).
+iOS and Android only report apps the host app declares: `npx nitro-app install`
+([`@gugell/nitro-app`](https://www.npmjs.com/package/@gugell/nitro-app)) writes them into Info.plist
+and the Android manifest ([setup](https://gugell.github.io/app-kit/guide/navigation)).

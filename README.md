@@ -1,7 +1,7 @@
-# nitro-ui-action-sheet
+# app-kit
 
-A predefined sheet of actions for whatever the person picked, in [NitroUI](https://nitro-ui.com)
-apps on iOS and Android. Give it a subject (a place, something to share) and a pack works out
+Building blocks for [NitroUI](https://nitro-ui.com) apps on iOS and Android, one package per job.
+The first ones: action sheets, a predefined sheet of actions for whatever the person picked. Give it a subject (a place, something to share) and a pack works out
 the actions: directions in every installed maps app, copy the address, share to WhatsApp…
 
 | Package                                                           | What                                                                                                                                                                     |
@@ -10,6 +10,7 @@ the actions: directions in every installed maps app, copy the address, share to 
 | [`@gugell/nitro-ui-action-sheet-navigation`](packages/navigation) | Directions in every installed maps, transit and ride app; copy address or coordinates; share the place.                                                                  |
 | [`@gugell/nitro-ui-action-sheet-share`](packages/share)           | Share destinations in the order you choose: WhatsApp, Telegram, Viber, Messenger, X, Messages, Mail, copy link, the system share sheet.                                  |
 | [`@gugell/navigation-apps`](packages/navigation-apps)             | The app catalog behind the navigation pack: deep links, web fallbacks, presentation order, query schemes. Plain TypeScript, also used from React Native.                 |
+| [`@gugell/nitro-app`](packages/cli)                               | The `nitro-app` CLI: `install` writes the URL schemes your packages probe into Info.plist and the Android manifest, `doctor` checks them.                                |
 
 | A place, in NitroUI's sheet                                                               | Share destinations                                                                           | The system action sheet                                                                            |
 | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -29,7 +30,7 @@ await openDirections(
 )
 ```
 
-Docs: https://gugell.github.io/nitro-ui-action-sheet/
+Docs: https://gugell.github.io/app-kit/
 
 ## Develop
 

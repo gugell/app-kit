@@ -11,14 +11,14 @@
     "telegram",
     "whatsapp"
   ],
-  "homepage": "https://github.com/gugell/nitro-ui-action-sheet#readme",
+  "homepage": "https://github.com/gugell/app-kit#readme",
   "bugs": {
-    "url": "https://github.com/gugell/nitro-ui-action-sheet/issues"
+    "url": "https://github.com/gugell/app-kit/issues"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gugell/nitro-ui-action-sheet.git",
+    "url": "git+https://github.com/gugell/app-kit.git",
     "directory": "packages/share"
   },
   "files": [
@@ -53,5 +53,36 @@
   },
   "peerDependencies": {
     "@gugell/nitro-ui-action-sheet": "workspace:^"
+  },
+  "nitroApp": {
+    "queries": {
+      "ios": [
+        "whatsapp",
+        "tg",
+        "viber",
+        "fb-messenger",
+        "twitter",
+        "sms",
+        "mailto"
+      ],
+      "android": {
+        "schemes": [
+          "whatsapp",
+          "tg",
+          "viber",
+          "fb-messenger",
+          "twitter",
+          "sms",
+          "mailto"
+        ],
+        "packages": [
+          "com.whatsapp",
+          "org.telegram.messenger",
+          "com.viber.voip",
+          "com.facebook.orca",
+          "com.twitter.android"
+        ]
+      }
+    }
   }
 }

@@ -7,7 +7,8 @@
       "@gugell/nitro-ui-action-sheet",
       "@gugell/nitro-ui-action-sheet-navigation",
       "@gugell/nitro-ui-action-sheet-share",
-      "@gugell/navigation-apps"
+      "@gugell/navigation-apps",
+      "@gugell/nitro-app"
     ]
   ],
   "updateInternalDependencies": "patch",

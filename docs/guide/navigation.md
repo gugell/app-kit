@@ -51,6 +51,10 @@ leave one out to drop its rows.
 
 ## Declarations
 
+`npx nitro-app install` writes every scheme the catalog probes (`IOS_QUERY_SCHEMES`,
+`ANDROID_QUERY_SCHEMES`, `ANDROID_QUERY_PACKAGES`) into Info.plist and the Android manifest; see the
+[CLI](./cli). By hand, it is:
+
 ```xml
 <!-- Info.plist -->
 <key>LSApplicationQueriesSchemes</key>

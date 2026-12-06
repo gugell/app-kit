@@ -23,3 +23,6 @@ export const calendarProvider: ActionProvider<CalendarEvent> = async (event, con
 - `context.canOpenURLs` is batched: probes from every provider in the sheet are one native call.
 - Empty sections are dropped; a sheet with no actions isn't shown.
 - Combine packs with `composeProviders(a, b)`: sections keep the order of the providers.
+- List every scheme the pack probes in its package.json, so `nitro-app install` declares them in the
+  app: `"nitroApp": { "queries": { "ios": [...], "android": { "schemes": [...], "packages": [...] } } }`.
+  Keep a test that the field matches the lists in code (as `navigation-apps` and `share` do).
