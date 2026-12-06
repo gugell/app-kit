@@ -1,0 +1,74 @@
+{
+  "name": "@gugell/nitro-ui-action-sheet",
+  "version": "0.1.0",
+  "description": "A predefined sheet of actions for whatever the person picked (a place, a link, a file) in NitroUI apps: packs supply the actions, the sheet is NitroUI's own sheet with detents or the system action sheet.",
+  "keywords": [
+    "action-sheet",
+    "android",
+    "bottom-sheet",
+    "ios",
+    "nitro",
+    "nitro-modules",
+    "nitro-ui",
+    "nitroui"
+  ],
+  "homepage": "https://github.com/gugell/nitro-ui-action-sheet#readme",
+  "bugs": {
+    "url": "https://github.com/gugell/nitro-ui-action-sheet/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugell/nitro-ui-action-sheet.git",
+    "directory": "packages/core"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts",
+    "Package.swift",
+    "ios",
+    "android/src",
+    "nitrogen/generated",
+    "nitro.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./pure": "./src/pure.ts",
+    "./engine": "./src/engine.ts",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "specs": "nitrogen"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "nitro-core": "catalog:",
+    "nitro-ui-core": "catalog:",
+    "nitrogen": "catalog:",
+    "react": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "nitro-ui-core": ">=0.3.0 <0.5.0",
+    "react": ">=19.3.0"
+  },
+  "nitroUI": {
+    "android": {
+      "activityInitializer": "com.margelo.nitro.actionsheet.ActionSheetActivity"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "classes": {
+    "SystemActionSheet": {
+      "android": {
+        "implementation": {
+          "className": "HybridSystemActionSheet"
+        },
+        "language": "kotlin"
+      },
+      "apple": {
+        "implementation": {
+          "className": "HybridSystemActionSheet"
+        },
+        "language": "swift"
+      }
+    },
+    "URLProbe": {
+      "android": {
+        "implementation": {
+          "className": "HybridURLProbe"
+        },
+        "language": "kotlin"
+      },
+      "apple": {
+        "implementation": {
+          "className": "HybridURLProbe"
+        },
+        "language": "swift"
+      }
+    }
+  }
+}

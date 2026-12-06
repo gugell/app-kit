@@ -1,0 +1,13 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": ["actionsheet"],
+  "apple": {
+    "moduleName": "NitroActionSheet"
+  },
+  "android": {
+    "namespace": ["actionsheet"],
+    "cxxLibName": "NitroActionSheet"
+  },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}
