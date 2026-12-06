@@ -1,0 +1,814 @@
+{
+  "names": {
+    "apple_maps": "Apple Maps",
+    "google_maps": "Google Maps",
+    "waze": "Waze",
+    "citymapper": "Citymapper",
+    "navigon": "Navigon",
+    "transit_app": "Transit App",
+    "yandex": "Yandex Navigator",
+    "uber": "Uber",
+    "tomtom": "Tomtom",
+    "bing_maps": "Bing Maps",
+    "sygic": "Sygic",
+    "here_maps": "HERE Maps",
+    "moovit": "Moovit",
+    "lyft": "Lyft",
+    "maps_me": "MAPS.ME",
+    "cabify": "Cabify",
+    "baidu": "Baidu Maps",
+    "taxis_99": "99 Taxi",
+    "gaode": "Gaode Maps (Amap)"
+  },
+  "iosQuerySchemes": [
+    "comgooglemaps",
+    "waze",
+    "citymapper",
+    "uber",
+    "lyft",
+    "navigon",
+    "transit",
+    "yandexnavi",
+    "tomtomhome",
+    "com.sygic.aura",
+    "here.directions",
+    "moovit",
+    "mapsme",
+    "cabify",
+    "baidumap",
+    "taxis99",
+    "iosamap",
+    "bingmaps"
+  ],
+  "androidQuerySchemes": [
+    "geo",
+    "http",
+    "https",
+    "google.navigation",
+    "waze",
+    "citymapper",
+    "uber",
+    "lyft",
+    "navigon",
+    "transit",
+    "yandexnavi",
+    "tomtomhome",
+    "com.sygic.aura",
+    "here.directions",
+    "moovit",
+    "mapsme",
+    "cabify",
+    "baidumap",
+    "taxis99",
+    "iosamap",
+    "bingmaps"
+  ],
+  "androidQueryPackages": ["com.google.android.apps.maps", "com.waze", "com.citymapper.app.release"],
+  "presented": {
+    "ios": [
+      "apple_maps",
+      "google_maps",
+      "waze",
+      "citymapper",
+      "transit_app",
+      "moovit",
+      "here_maps",
+      "sygic",
+      "yandex",
+      "tomtom",
+      "navigon",
+      "uber",
+      "lyft",
+      "cabify",
+      "taxis_99",
+      "baidu",
+      "gaode",
+      "maps_me"
+    ],
+    "android": [
+      "google_maps",
+      "waze",
+      "citymapper",
+      "moovit",
+      "here_maps",
+      "sygic",
+      "yandex",
+      "uber",
+      "lyft",
+      "cabify",
+      "taxis_99",
+      "baidu",
+      "gaode",
+      "maps_me"
+    ]
+  },
+  "urls": {
+    "coords": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&directionsmode=driving",
+          "android": "google.navigation:q=48.2082,16.3738&mode=d",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "waze": {
+          "ios": "waze://?ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Destination/16.3738/48.2082",
+          "android": "navigon://coordinate/Destination/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738",
+          "android": "transit://directions?to=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Destination",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Destination",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Destination",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Destination",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=&type=driving",
+          "android": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=&type=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Destination&mode=driving",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Destination&mode=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Destination&dev=0&t=0",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Destination&dev=0&t=0",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=48.2082%2C16.3738"
+        }
+      }
+    },
+    "named": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&directionsmode=driving",
+          "android": "google.navigation:q=48.2082,16.3738&mode=d",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "waze": {
+          "ios": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "android": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738",
+          "android": "transit://directions?to=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=driving",
+          "android": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=driving",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=0",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=0",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        }
+      }
+    },
+    "withStart": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&saddr=48.1986%2C16.3695&directionsmode=driving",
+          "android": "google.navigation:q=48.2082,16.3738&mode=d",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "waze": {
+          "ios": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96&startcoord=48.1986%2C16.3695",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96&startcoord=48.1986%2C16.3695",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "android": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738&from=48.1986%2C16.3695",
+          "android": "transit://directions?to=48.2082%2C16.3738&from=48.1986%2C16.3695",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96&orig_lat=48.1986&orig_lon=16.3695",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96&orig_lat=48.1986&orig_lon=16.3695",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=48.1986,16.3695&saddr=Hotel Sacher&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=driving",
+          "android": "mapsme://route?sll=48.1986,16.3695&saddr=Hotel Sacher&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=driving",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=0",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=0",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        }
+      }
+    },
+    "driving": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&directionsmode=driving",
+          "android": "google.navigation:q=48.2082,16.3738&mode=d",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "waze": {
+          "ios": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "android": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738",
+          "android": "transit://directions?to=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=driving",
+          "android": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=driving",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=driving",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=0",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=0",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        }
+      }
+    },
+    "walking": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=w",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=w",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=w",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=w"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&directionsmode=walking",
+          "android": "google.navigation:q=48.2082,16.3738&mode=w",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "waze": {
+          "ios": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "android": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738",
+          "android": "transit://directions?to=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|walk",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=walking",
+          "android": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=walking",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=walking",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=walking",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=1",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=1",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        }
+      }
+    },
+    "transit": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=r",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=r",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=r",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96&dirflg=r"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&directionsmode=transit",
+          "android": "google.navigation:q=48.2082,16.3738&mode=r",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "waze": {
+          "ios": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "android": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738",
+          "android": "transit://directions?to=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=transit",
+          "android": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=transit",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=transit",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=transit",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=2",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=2",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        }
+      }
+    },
+    "bicycling": {
+      "appleWeb": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "googleWeb": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+      "apps": {
+        "apple_maps": {
+          "ios": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "http://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://maps.apple.com/?daddr=48.2082%2C16.3738&q=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "google_maps": {
+          "ios": "comgooglemaps://?daddr=48.2082%2C16.3738&directionsmode=bicycling",
+          "android": "google.navigation:q=48.2082,16.3738&mode=b",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "waze": {
+          "ios": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "android": "waze://?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082,16.3738&navigate=yes",
+          "webFallback": "https://waze.com/ul?q=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96&ll=48.2082%2C16.3738&navigate=yes"
+        },
+        "citymapper": {
+          "ios": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "citymapper://directions?endcoord=48.2082%2C16.3738&endname=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "navigon": {
+          "ios": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "android": "navigon://coordinate/Café & Bar / Ö/16.3738/48.2082",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "transit_app": {
+          "ios": "transit://directions?to=48.2082%2C16.3738",
+          "android": "transit://directions?to=48.2082%2C16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "yandex": {
+          "ios": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "android": "yandexnavi://build_route_on_map?lat_to=48.2082&lon_to=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "uber": {
+          "ios": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "uber://?action=setPickup&dropoff%5Blatitude%5D=48.2082&dropoff%5Blongitude%5D=16.3738&dropoff%5Bnickname%5D=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "tomtom": {
+          "ios": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "android": "tomtomhome://geo:action=navigateto&lat=48.2082&long=16.3738&name=Caf%C3%A9%20%26%20Bar%20%2F%20%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "bing_maps": {
+          "ios": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "android": "bingmaps:?rtp=~pos.48.2082_16.3738_Café & Bar / Ö",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "sygic": {
+          "ios": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "android": "com.sygic.aura://coordinate|16.3738|48.2082|drive",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "here_maps": {
+          "ios": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "here.directions://v1.0/mylocation/48.2082,16.3738?destination=48.2082%2C16.3738&name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "moovit": {
+          "ios": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "moovit://directions?dest_lat=48.2082&dest_lon=16.3738&dest_name=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "lyft": {
+          "ios": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "android": "lyft://ridetype?destination%5Blatitude%5D=48.2082&destination%5Blongitude%5D=16.3738",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "maps_me": {
+          "ios": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=bicycling",
+          "android": "mapsme://route?sll=&saddr=&dll=48.2082,16.3738&daddr=Café & Bar / Ö&type=bicycling",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "cabify": {
+          "ios": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "cabify://journey?latitude=48.2082&longitude=16.3738&address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "baidu": {
+          "ios": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=riding",
+          "android": "baidumap://map/direction?destination=latlng:48.2082,16.3738|name:Café & Bar / Ö&mode=riding",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "taxis_99": {
+          "ios": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "android": "taxis99://request?drop-latitude=48.2082&drop-longitude=16.3738&drop-address=Caf%C3%A9+%26+Bar+%2F+%C3%96",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        },
+        "gaode": {
+          "ios": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=3",
+          "android": "iosamap://path?dlat=48.2082&dlon=16.3738&dname=Caf%C3%A9+%26+Bar+%2F+%C3%96&dev=0&t=3",
+          "webFallback": "https://www.google.com/maps/dir/?api=1&travelmode=bicycling&destination=Caf%C3%A9+%26+Bar+%2F+%C3%96"
+        }
+      }
+    }
+  }
+}
