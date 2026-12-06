@@ -1,6 +1,6 @@
 {
   "name": "@gugell/nitro-ui-action-sheet-share",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Share destinations for @gugell/nitro-ui-action-sheet: WhatsApp, Telegram, Viber, Messenger, X, Messages, Mail, copy link and the system share sheet, in the order you choose, showing only the apps installed.",
   "keywords": [
     "action-sheet",

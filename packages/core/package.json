@@ -1,6 +1,6 @@
 {
   "name": "@gugell/nitro-ui-action-sheet",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A predefined sheet of actions for whatever the person picked (a place, a link, a file) in NitroUI apps: packs supply the actions, the sheet is NitroUI's own sheet with detents or the system action sheet.",
   "keywords": [
     "action-sheet",
