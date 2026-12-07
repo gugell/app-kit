@@ -1,5 +1,12 @@
 # @gugell/nitro-app
 
+## 0.3.1
+
+### Patch Changes
+
+- [#4](https://github.com/gugell/app-kit/pull/4) [`1b6c36a`](https://github.com/gugell/app-kit/commit/1b6c36a8aa957b9e9ee0fdf9681de000e6873035) Thanks [@gugell](https://github.com/gugell)! - 0.3.0 shipped without its built `dist`, so the `nitro-app` command was missing. Every package with a
+  build now builds in the release step and before it is packed.
+
 ## 0.3.0
 
 No changes in this release.

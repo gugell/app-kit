@@ -1,5 +1,13 @@
 # @gugell/nitro-ui-action-sheet-navigation
 
+## 0.3.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @gugell/nitro-ui-action-sheet@0.3.1
+  - @gugell/navigation-apps@0.3.1
+
 ## 0.3.0
 
 ### Patch Changes

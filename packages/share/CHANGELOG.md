@@ -1,5 +1,12 @@
 # @gugell/nitro-ui-action-sheet-share
 
+## 0.3.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @gugell/nitro-ui-action-sheet@0.3.1
+
 ## 0.3.0
 
 ### Patch Changes
