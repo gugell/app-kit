@@ -1,6 +1,6 @@
 {
   "name": "@gugell/nitro-ui-action-sheet-navigation",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Directions and place actions for @gugell/nitro-ui-action-sheet: every installed maps, transit and ride app, copy the address or coordinates, share the place.",
   "keywords": [
     "action-sheet",
