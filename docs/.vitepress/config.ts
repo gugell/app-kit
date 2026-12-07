@@ -25,6 +25,7 @@ export default defineConfig({
         items: [
           { text: 'Navigation', link: '/guide/navigation' },
           { text: 'Share', link: '/guide/share' },
+          { text: 'React Native', link: '/guide/react-native' },
           { text: 'Writing a pack', link: '/guide/writing-a-pack' },
         ],
       },

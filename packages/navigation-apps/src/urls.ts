@@ -10,7 +10,6 @@ const GOOGLE_WEB_MODE: Record<TransportMode, string> = {
   bicycling: 'bicycling',
   transit: 'transit',
 }
-const GOOGLE_ANDROID_MODE: Record<TransportMode, string> = { driving: 'd', walking: 'w', bicycling: 'b', transit: 'r' }
 const BAIDU_MODE: Record<TransportMode, string> = {
   driving: 'driving',
   walking: 'walking',
@@ -38,6 +37,22 @@ export function buildGoogleMapsWebUrl(options: NavigationOptions): string {
     api: '1',
     travelmode: GOOGLE_WEB_MODE[transportMode],
     destination: destinationName ?? `${destination.lat},${destination.lng}`,
+  })
+  return `https://www.google.com/maps/dir/?${params}`
+}
+
+/**
+ * Google Maps on Android: the universal https link. Google Maps owns it as a verified app link, so
+ * it opens Maps directly; the `google.navigation:` intent it replaces is also claimed by Waze, so
+ * Android asked which app to use. Navigation starts at once from the current location (no `start`).
+ */
+export function googleMapsAndroidUrl(destination: string, start: string, transportMode: TransportMode): string {
+  const params = query({
+    api: '1',
+    ...(start && { origin: start }),
+    destination,
+    travelmode: GOOGLE_WEB_MODE[transportMode],
+    ...(!start && { dir_action: 'navigate' }),
   })
   return `https://www.google.com/maps/dir/?${params}`
 }
@@ -88,7 +103,7 @@ export function buildAppUrl(app: NavigationApp, options: NavigationOptions, plat
     }
 
     case NavigationApp.GOOGLE_MAPS: {
-      if (platform === 'android') return `google.navigation:q=${daddr}&mode=${GOOGLE_ANDROID_MODE[transportMode]}`
+      if (platform === 'android') return googleMapsAndroidUrl(daddr, saddr, transportMode)
       const params = query({ daddr, ...(saddr && { saddr }), directionsmode: transportMode })
       return `comgooglemaps://?${params}`
     }

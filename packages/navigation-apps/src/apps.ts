@@ -73,8 +73,16 @@ export const APPS_BY_PLATFORM: Record<AppPlatform, readonly NavigationApp[]> = {
 export const PROBE_OPTIONS: NavigationOptions = { destination: { lat: 0, lng: 0 } }
 
 /** The URL whose openability says the app is installed; null for an app with no deep link. */
+/**
+ * Google Maps on Android opens through an https link any browser can open, so it is probed by its
+ * intent scheme instead (declared in its queries).
+ */
+const GOOGLE_ANDROID_PROBE = 'google.navigation:q=0,0&mode=d'
+
 export const probeUrl = (app: NavigationApp, platform: AppPlatform): string | null =>
-  buildAppUrl(app, PROBE_OPTIONS, platform)
+  platform === 'android' && app === NavigationApp.GOOGLE_MAPS
+    ? GOOGLE_ANDROID_PROBE
+    : buildAppUrl(app, PROBE_OPTIONS, platform)
 
 /** Apple Maps ships with iOS: it is never probed. */
 export const isAlwaysInstalled = (app: NavigationApp, platform: AppPlatform): boolean =>

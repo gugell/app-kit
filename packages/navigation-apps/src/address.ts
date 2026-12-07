@@ -1,11 +1,9 @@
 // Directions to a street address, for places with no point on the map. Only apps with a documented
 // address parameter build one; every other app answers null and is left out of the picker.
 import { query } from './query'
-import { appleDirFlag, buildAppUrl } from './urls'
+import { appleDirFlag, buildAppUrl, googleMapsAndroidUrl } from './urls'
 import { NavigationApp } from './types'
 import type { AddressNavigationOptions, AppPlatform, DirectionsTarget, NavigationOptions, TransportMode } from './types'
-
-const GOOGLE_ANDROID_MODE: Record<TransportMode, string> = { driving: 'd', walking: 'w', bicycling: 'b', transit: 'r' }
 
 function appleParams(address: string, name: string | undefined, mode: TransportMode): string {
   return query({ daddr: address, ...(name && { q: name }), ...appleDirFlag(mode) })
@@ -22,9 +20,7 @@ export function buildAddressAppUrl(
     case NavigationApp.APPLE_MAPS:
       return `http://maps.apple.com/?${appleParams(address, destinationName, transportMode)}`
     case NavigationApp.GOOGLE_MAPS:
-      if (platform === 'android') {
-        return `google.navigation:q=${encodeURIComponent(address)}&mode=${GOOGLE_ANDROID_MODE[transportMode]}`
-      }
+      if (platform === 'android') return googleMapsAndroidUrl(address, '', transportMode)
       return `comgooglemaps://?${query({ daddr: address, directionsmode: transportMode })}`
     case NavigationApp.WAZE:
       return `waze://?q=${encodeURIComponent(address)}&navigate=yes`
