@@ -1,0 +1,85 @@
+{
+  "name": "@gugell/react-native-navigation-apps",
+  "version": "0.2.0",
+  "description": "Directions in React Native: every installed maps, transit and ride app from @gugell/navigation-apps, opened through Linking, with an Expo config plugin that declares the query schemes.",
+  "keywords": [
+    "apple-maps",
+    "directions",
+    "expo",
+    "google-maps",
+    "navigation",
+    "react-native",
+    "waze"
+  ],
+  "homepage": "https://github.com/gugell/app-kit#readme",
+  "bugs": {
+    "url": "https://github.com/gugell/app-kit/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gugell/app-kit.git",
+    "directory": "packages/react-native-navigation"
+  },
+  "files": [
+    "dist",
+    "app.plugin.js",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./expo": {
+      "import": {
+        "types": "./dist/expo.d.mts",
+        "default": "./dist/expo.mjs"
+      },
+      "require": {
+        "types": "./dist/expo.d.cts",
+        "default": "./dist/expo.cjs"
+      }
+    },
+    "./app.plugin.js": "./app.plugin.js",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@gugell/navigation-apps": "workspace:*"
+  },
+  "devDependencies": {
+    "@expo/config-plugins": "58.0.14",
+    "tsdown": "0.23.7",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "@expo/config-plugins": "*",
+    "react-native": "*"
+  },
+  "peerDependenciesMeta": {
+    "@expo/config-plugins": {
+      "optional": true
+    }
+  }
+}

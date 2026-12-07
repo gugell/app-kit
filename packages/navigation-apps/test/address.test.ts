@@ -12,7 +12,7 @@ describe('directions to an address', () => {
       'comgooglemaps://?daddr=Stephansplatz+1%2C+1010+Wien&directionsmode=driving',
     )
     expect(directionsUrl(NavigationApp.GOOGLE_MAPS, { address, transportMode: 'walking' }, 'android')).toBe(
-      'google.navigation:q=Stephansplatz%201%2C%201010%20Wien&mode=w',
+      'https://www.google.com/maps/dir/?api=1&destination=Stephansplatz+1%2C+1010+Wien&travelmode=walking&dir_action=navigate',
     )
     expect(directionsUrl(NavigationApp.WAZE, { address }, 'ios')).toBe(
       'waze://?q=Stephansplatz%201%2C%201010%20Wien&navigate=yes',

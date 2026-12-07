@@ -8,11 +8,12 @@
       "@gugell/nitro-ui-action-sheet-navigation",
       "@gugell/nitro-ui-action-sheet-share",
       "@gugell/navigation-apps",
-      "@gugell/nitro-app"
+      "@gugell/nitro-app",
+      "@gugell/react-native-navigation-apps"
     ]
   ],
   "updateInternalDependencies": "patch",
-  "changelog": ["@changesets/changelog-github", { "repo": "gugell/nitro-ui-action-sheet" }],
+  "changelog": ["@changesets/changelog-github", { "repo": "gugell/app-kit" }],
   "commit": false,
   "format": false,
   "privatePackages": { "version": false, "tag": false }

@@ -25,7 +25,9 @@ describe('directionsProvider', () => {
     const { context, opened } = fakeContext('android', has('google.navigation'))
     const [section] = await directionsProvider({ labels })(porgy, context)
     await section?.actions[0]?.run()
-    expect(opened).toEqual(['google.navigation:q=48.2047,16.3737&mode=d'])
+    expect(opened).toEqual([
+      'https://www.google.com/maps/dir/?api=1&destination=48.2047%2C16.3737&travelmode=driving&dir_action=navigate',
+    ])
   })
 
   it('offers only apps that take an address for a place without a point', async () => {

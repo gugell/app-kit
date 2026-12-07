@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "pnpm --filter @gugell/navigation-apps build",
+    "build": "pnpm -r --filter @gugell/navigation-apps --filter @gugell/react-native-navigation-apps build",
     "typecheck": "pnpm build && pnpm -r typecheck",
     "test": "pnpm build && pnpm -r test",
     "specs": "pnpm --filter @gugell/nitro-ui-action-sheet specs",
