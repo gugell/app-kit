@@ -1,5 +1,13 @@
 # @gugell/nitro-ui-action-sheet-navigation
 
+## 0.3.0
+
+### Patch Changes
+
+- Updated dependencies [[`857beb5`](https://github.com/gugell/app-kit/commit/857beb5c7727e332d6d33721a02b3c1a7e34382c)]:
+  - @gugell/navigation-apps@0.3.0
+  - @gugell/nitro-ui-action-sheet@0.3.0
+
 ## 0.2.0
 
 ### Patch Changes

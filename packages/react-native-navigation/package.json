@@ -1,6 +1,6 @@
 {
   "name": "@gugell/react-native-navigation-apps",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Directions in React Native: every installed maps, transit and ride app from @gugell/navigation-apps, opened through Linking, with an Expo config plugin that declares the query schemes.",
   "keywords": [
     "apple-maps",
